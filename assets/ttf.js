@@ -73,7 +73,8 @@
     ".ttf-claim{margin:32px 0 8px;padding:18px 20px;border:1.5px dashed #172233;border-radius:12px;background:#fff;max-width:820px}" +
     ".ttf-claim h2{margin:0 0 6px;font-size:24px}.ttf-claim p{margin:0 0 12px}" +
     ".ttf-claim a.b{display:inline-block;padding:10px 16px;border-radius:8px;background:#172233;color:#fff;text-decoration:none;font-weight:600;margin:0 8px 6px 0}" +
-    ".ttf-claim a.l{display:inline-block;padding:10px 4px;font-weight:600}";
+    ".ttf-claim a.l{display:inline-block;padding:10px 4px;font-weight:600}" +
+    ".btns a.btn:not(.primary){color:#172233!important}";
   d.head.appendChild(css);
 
   function badge(slug, small) {
