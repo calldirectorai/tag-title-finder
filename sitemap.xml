@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tagtitlefinder.com/maryland/duplicate-title/</loc>
+    <lastmod>2026-12-04T02:56:13.095Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tagtitlefinder.com/maryland/tag-and-title-fees/</loc>
     <lastmod>2026-12-04T02:56:04.949Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -18,11 +23,6 @@
   <url>
     <loc>https://tagtitlefinder.com/maryland/title-transfer/</loc>
     <lastmod>2026-12-04T02:55:25.837Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/duplicate-title/</loc>
-    <lastmod>2026-12-04T02:55:12.265Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
