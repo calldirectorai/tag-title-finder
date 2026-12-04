@@ -1,6 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tagtitlefinder.com/maryland/lien-release/</loc>
+    <lastmod>2026-12-04T02:44:01.226Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/</loc>
+    <lastmod>2026-12-04T02:43:49.301Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/tag-and-title-fees/</loc>
+    <lastmod>2026-12-04T02:43:45.019Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/new-to-maryland/</loc>
+    <lastmod>2026-12-04T02:43:40.782Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/registration-renewal/</loc>
+    <lastmod>2026-12-04T02:43:36.448Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/title-transfer/</loc>
+    <lastmod>2026-12-04T02:43:32.304Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/duplicate-title/</loc>
+    <lastmod>2026-12-04T02:43:27.481Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/gift-a-car/</loc>
+    <lastmod>2026-12-04T02:42:20.243Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/temporary-tags/</loc>
+    <lastmod>2026-12-04T02:42:14.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/historic-tags/</loc>
+    <lastmod>2026-12-04T02:41:02.345Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tagtitlefinder.com/maryland/open-weekends/</loc>
     <lastmod>2026-12-04T02:40:39.922Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -16,11 +66,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tagtitlefinder.com/maryland/historic-tags/</loc>
-    <lastmod>2026-12-04T02:40:14.444Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://tagtitlefinder.com/maryland/baltimore/baltimore/</loc>
     <lastmod>2026-11-08T05:07:09.378Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -33,31 +78,6 @@
   <url>
     <loc>https://tagtitlefinder.com/maryland/agency/three-brothers-tag-title/</loc>
     <lastmod>2026-11-08T05:03:06.840Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/duplicate-title/</loc>
-    <lastmod>2026-11-08T04:40:36.137Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/registration-renewal/</loc>
-    <lastmod>2026-11-08T04:40:28.262Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/new-to-maryland/</loc>
-    <lastmod>2026-11-04T21:30:00.562Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/temporary-tags/</loc>
-    <lastmod>2026-11-04T21:29:44.177Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/title-transfer/</loc>
-    <lastmod>2026-11-04T21:29:34.983Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -156,28 +176,8 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tagtitlefinder.com/</loc>
-    <lastmod>2026-11-02T19:49:40.136Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/gift-a-car/</loc>
-    <lastmod>2026-11-02T19:48:35.591Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/lien-release/</loc>
-    <lastmod>2026-11-02T19:45:37.953Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://tagtitlefinder.com/privacy/</loc>
     <lastmod>2026-11-02T19:40:12.166Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/tag-and-title-fees/</loc>
-    <lastmod>2026-11-02T19:39:43.429Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
