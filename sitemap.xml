@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tagtitlefinder.com/maryland/open-weekends/</loc>
+    <lastmod>2026-12-04T03:55:22.404Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tagtitlefinder.com/</loc>
     <lastmod>2026-12-04T03:54:54.954Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -273,11 +278,6 @@
   <url>
     <loc>https://tagtitlefinder.com/maryland/historic-tags/</loc>
     <lastmod>2026-12-04T02:41:02.345Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/open-weekends/</loc>
-    <lastmod>2026-12-04T02:40:39.922Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
