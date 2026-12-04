@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tagtitlefinder.com/maryland/title-transfer/</loc>
+    <lastmod>2026-12-04T05:01:22.525Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/tag-and-title-fees/</loc>
+    <lastmod>2026-12-04T05:01:05.474Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/registration-renewal/</loc>
+    <lastmod>2026-12-04T05:01:04.565Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tagtitlefinder.com/maryland/renovacion-de-registro/</loc>
     <lastmod>2026-12-04T05:00:37.047Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -251,23 +266,8 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tagtitlefinder.com/maryland/registration-renewal/</loc>
-    <lastmod>2026-12-04T02:56:35.891Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/title-transfer/</loc>
-    <lastmod>2026-12-04T02:56:20.841Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://tagtitlefinder.com/maryland/duplicate-title/</loc>
     <lastmod>2026-12-04T02:56:13.095Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/tag-and-title-fees/</loc>
-    <lastmod>2026-12-04T02:56:04.949Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
