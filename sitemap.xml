@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tagtitlefinder.com/maryland/howard-county/jessup/</loc>
+    <lastmod>2026-12-04T15:42:00.852Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tagtitlefinder.com/</loc>
     <lastmod>2026-12-04T15:41:34.743Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -23,11 +28,6 @@
   <url>
     <loc>https://tagtitlefinder.com/maryland/howard-county/ellicott-city/</loc>
     <lastmod>2026-12-04T15:41:02.107Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/howard-county/jessup/</loc>
-    <lastmod>2026-12-04T15:40:53.493Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
