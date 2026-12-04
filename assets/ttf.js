@@ -141,13 +141,14 @@
       "#ttf-bubble{position:fixed;right:24px;bottom:96px;z-index:999998;max-width:240px;background:#fff;color:#172233;border:1.5px solid #172233;border-radius:12px;box-shadow:0 8px 24px rgba(23,34,51,.18);padding:12px 30px 12px 14px;font:15px/1.4 'Source Sans 3',system-ui,sans-serif;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s;pointer-events:none}" +
       "#ttf-bubble.on{opacity:1;transform:none;pointer-events:auto}#ttf-bubble b{display:block;margin-bottom:2px}" +
       "#ttf-bubble button{position:absolute;top:4px;right:6px;border:0;background:none;font-size:18px;line-height:1;color:#48566B;cursor:pointer;padding:4px}" +
-      "@media (prefers-reduced-motion:reduce){#ttf-bubble{transition:none;transform:none}}";
+      "@media (prefers-reduced-motion:reduce){#ttf-bubble{transition:none;transform:none}}" +
+      "#ttf-bubble .s{display:none}@media (max-width:600px){#ttf-bubble{right:88px;bottom:30px;max-width:200px;padding:9px 28px 9px 12px;font-size:14px}#ttf-bubble .l{display:none}#ttf-bubble .s{display:inline}}";
     d.head.appendChild(bc);
     var bub = d.createElement("div");
     bub.id = "ttf-bubble"; bub.setAttribute("role", "status");
     bub.innerHTML = es
-      ? "<b>¿Necesita una respuesta rápida?</b>Pregúnteme qué llevar, cuánto cuesta o qué agencia está cerca."
-      : "<b>Need a quick answer?</b>Ask me what to bring, what it costs, or which agency is near you.";
+      ? "<b>¿Necesita una respuesta rápida?</b><span class=\"l\">Pregúnteme qué llevar, cuánto cuesta o qué agencia está cerca.</span><span class=\"s\">Pregúnteme aquí.</span>"
+      : "<b>Need a quick answer?</b><span class=\"l\">Ask me what to bring, what it costs, or which agency is near you.</span><span class=\"s\">Ask me here.</span>";
     var x = d.createElement("button"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.textContent = "×";
     bub.appendChild(x);
     var hideT = null;
@@ -162,7 +163,14 @@
     var seen = false; try { seen = sessionStorage.getItem("ttfBub") === "1"; } catch (er) {}
     if (!seen) {
       d.body.appendChild(bub);
-      setTimeout(function () { bub.classList.add("on"); hideT = setTimeout(hide, 15000); }, 2500);
+      var showB = function () { bub.classList.add("on"); hideT = setTimeout(hide, 15000); };
+      if (window.matchMedia && window.matchMedia("(max-width:600px)").matches) {
+        /* Phones: wait until the visitor scrolls past the first screen, so the bubble never covers the search box or call buttons up top */
+        var onS = function () { if (window.scrollY > 500) { window.removeEventListener("scroll", onS); setTimeout(showB, 600); } };
+        window.addEventListener("scroll", onS, { passive: true });
+      } else {
+        setTimeout(showB, 2500);
+      }
     }
   }
 })();
