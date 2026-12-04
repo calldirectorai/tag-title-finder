@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tagtitlefinder.com/maryland/historic-tags/</loc>
+    <lastmod>2026-12-04T02:40:14.444Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/open-weekends/</loc>
+    <lastmod>2026-12-04T02:39:57.578Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/vr-027-tag-return-form/</loc>
+    <lastmod>2026-12-04T02:39:49.147Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://tagtitlefinder.com/maryland/plate-return/</loc>
+    <lastmod>2026-12-04T02:39:13.378Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tagtitlefinder.com/maryland/baltimore/baltimore/</loc>
     <lastmod>2026-11-08T05:07:09.378Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -16,11 +36,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tagtitlefinder.com/maryland/open-weekends/</loc>
-    <lastmod>2026-11-08T04:40:43.578Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://tagtitlefinder.com/maryland/duplicate-title/</loc>
     <lastmod>2026-11-08T04:40:36.137Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -33,11 +48,6 @@
   <url>
     <loc>https://tagtitlefinder.com/maryland/new-to-maryland/</loc>
     <lastmod>2026-11-04T21:30:00.562Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/historic-tags/</loc>
-    <lastmod>2026-11-04T21:29:53.547Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -166,18 +176,8 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://tagtitlefinder.com/maryland/vr-027-tag-return-form/</loc>
-    <lastmod>2026-11-02T19:40:04.590Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://tagtitlefinder.com/maryland/tag-and-title-fees/</loc>
     <lastmod>2026-11-02T19:39:43.429Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/plate-return/</loc>
-    <lastmod>2026-11-02T19:39:29.087Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
