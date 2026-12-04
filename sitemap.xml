@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tagtitlefinder.com/maryland/temporary-tags/</loc>
+    <lastmod>2026-12-04T02:58:12.045Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://tagtitlefinder.com/maryland/placas-temporales/</loc>
     <lastmod>2026-12-04T02:57:59.323Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -8,11 +13,6 @@
   <url>
     <loc>https://tagtitlefinder.com/maryland/registration-renewal/</loc>
     <lastmod>2026-12-04T02:56:35.891Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://tagtitlefinder.com/maryland/temporary-tags/</loc>
-    <lastmod>2026-12-04T02:56:28.487Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
