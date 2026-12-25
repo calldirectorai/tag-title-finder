@@ -87,6 +87,43 @@
     return b;
   }
 
+  /* Business menu links, December 31 notice and the "work vehicle" box. Added here so account syncs of single pages can't drop them. */
+  (function () {
+    var path = location.pathname, isEs = d.documentElement.lang === "es" || /placas|renovacion|transferencia/.test(path);
+    var st = d.createElement("style");
+    st.textContent =
+      "header.site nav{display:flex;flex-wrap:wrap;row-gap:4px}header.site nav a.biz-l{color:#172233;font-weight:600}" +
+      ".ttf-dl{background:#172233;color:#fff;font:600 15px/1.4 'Source Sans 3',system-ui,sans-serif}.ttf-dl a{display:block;max-width:1040px;margin:0 auto;padding:10px 20px;color:#fff;text-decoration:none}.ttf-dl u{color:#FFD24A;text-underline-offset:3px}" +
+      ".ttf-biz{margin:1.6em 0;padding:18px 20px;border:1px solid #D5DAE1;border-left:5px solid #E0A800;border-radius:12px;background:#fff;max-width:820px}.ttf-biz h2{margin:0 0 6px}.ttf-biz p{margin:0}.ttf-biz a{font-weight:600}";
+    d.head.appendChild(st);
+    var nav = d.querySelector("header.site nav");
+    if (nav) {
+      [["/maryland/business-vehicles/", isEs ? "Para negocios" : "For business"], ["/maryland/list-your-agency/", isEs ? "Para agencias" : "For agencies"]].forEach(function (l) {
+        var a = nav.querySelector('a[href="' + l[0] + '"]');
+        if (!a) { a = d.createElement("a"); a.href = l[0]; a.textContent = l[1]; nav.appendChild(a); }
+        a.className = "biz-l";
+        a.addEventListener("click", function () { ev("menu_biz_click", { to: l[0] }); });
+      });
+    }
+    /* Notice ends by itself at midnight Eastern when December 31, 2026 is over */
+    var hd = d.querySelector("header.site");
+    if (hd && Date.now() < Date.UTC(2027, 0, 1, 5) && path.indexOf("/out-of-state-plates") < 0) {
+      var n = d.createElement("div"); n.className = "ttf-dl";
+      n.innerHTML = '<a href="/maryland/out-of-state-plates/">' + (isEs
+        ? "¿Placas de otro estado en Maryland? La exención de impuestos termina el 31 de diciembre. <u>Vea sus fechas (en inglés)</u>"
+        : "Out-of-state plates in Maryland? A tax break ends December 31. <u>Check your dates</u>") + "</a>";
+      n.firstChild.addEventListener("click", function () { ev("deadline_notice_click", { page_type: page }); });
+      hd.parentNode.insertBefore(n, hd);
+    }
+    var rq = d.getElementById("request");
+    if (rq && !isEs && (page === "guide" || page === "home") && !d.querySelector(".biz") && path.indexOf("/business-vehicles") < 0) {
+      var bx = d.createElement("section"); bx.className = "ttf-biz";
+      bx.innerHTML = '<h2>Titling a work vehicle?</h2><p>A company has to prove it exists before it can title a truck, van or car. <a href="/maryland/business-vehicles/">See what a business has to bring</a></p>';
+      bx.querySelector("a").addEventListener("click", function () { ev("work_vehicle_click", { topic: path }); });
+      rq.parentNode.insertBefore(bx, rq);
+    }
+  })();
+
   /* Agency page: badge under the h1, claim box at the end of main */
   if (page === "agency") {
     var slug = d.body.getAttribute("data-listing") || "";
