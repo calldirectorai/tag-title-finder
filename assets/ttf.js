@@ -92,7 +92,7 @@
     var path = location.pathname, isEs = d.documentElement.lang === "es" || /placas|renovacion|transferencia/.test(path);
     var st = d.createElement("style");
     st.textContent =
-      "header.site nav{display:flex;flex-wrap:wrap;row-gap:4px}header.site nav a.biz-l{color:#172233;font-weight:600}" +
+      "header.site nav{display:flex;flex-wrap:wrap;row-gap:4px;align-items:center}header.site nav a.biz-l{color:#172233;font-weight:600}header.site nav a.ag-l{background:#E0A800;border-radius:999px;padding:3px 12px}header.site nav a.ag-l:hover{background:#FFD24A}" +
       ".ttf-dl{background:#172233;color:#fff;font:600 15px/1.4 'Source Sans 3',system-ui,sans-serif}.ttf-dl a{display:block;max-width:1040px;margin:0 auto;padding:10px 20px;color:#fff;text-decoration:none}.ttf-dl u{color:#FFD24A;text-underline-offset:3px}" +
       ".ttf-biz{margin:1.6em 0;padding:18px 20px;border:1px solid #D5DAE1;border-left:5px solid #E0A800;border-radius:12px;background:#fff;max-width:820px}.ttf-biz h2{margin:0 0 6px}.ttf-biz p{margin:0}.ttf-biz a{font-weight:600}";
     d.head.appendChild(st);
@@ -101,7 +101,7 @@
       [["/maryland/business-vehicles/", isEs ? "Para negocios" : "For business"], ["/maryland/list-your-agency/", isEs ? "Para agencias" : "For agencies"]].forEach(function (l) {
         var a = nav.querySelector('a[href="' + l[0] + '"]');
         if (!a) { a = d.createElement("a"); a.href = l[0]; a.textContent = l[1]; nav.appendChild(a); }
-        a.className = "biz-l";
+        a.className = "biz-l" + (l[0].indexOf("list-your-agency") > 0 ? " ag-l" : "");
         a.addEventListener("click", function () { ev("menu_biz_click", { to: l[0] }); });
       });
     }
@@ -114,6 +114,38 @@
         : "Out-of-state plates in Maryland? A tax break ends December 31. <u>Check your dates</u>") + "</a>";
       n.firstChild.addEventListener("click", function () { ev("deadline_notice_click", { page_type: page }); });
       hd.parentNode.insertBefore(n, hd);
+    }
+    var bar = d.querySelector(".ttf-dl");
+    if (bar && path.indexOf("/list-your-agency") < 0) {
+      var a3 = d.createElement("a"); a3.className = "own"; a3.href = "/maryland/list-your-agency/#services";
+      a3.innerHTML = isEs ? "¿Tiene una agencia? <u>Vea los servicios</u>" : "Own an agency? <u>See our services</u>";
+      a3.addEventListener("click", function () { ev("agency_services_click", { place: "top", topic: path }); });
+      bar.appendChild(a3);
+      st.textContent += ".ttf-dl a.own{display:none}@media (min-width:900px){.ttf-dl{display:flex;justify-content:space-between;padding:0 max(20px,calc((100% - 1000px)/2))}.ttf-dl a,.ttf-dl a.own{display:block;margin:0;padding:10px 0}}";
+    }
+    /* Services for agency owners: on every page except the agency page itself */
+    var AG = "/maryland/list-your-agency/";
+    if (path.indexOf(AG) < 0) {
+      if (hd && !d.querySelector(".ttf-dl")) {
+        var n2 = d.createElement("div"); n2.className = "ttf-dl";
+        n2.innerHTML = '<a href="' + AG + '#services">' + (isEs ? "¿Tiene una agencia de títulos y placas? <u>Vea los servicios (en inglés)</u>" : "Own a tag and title agency? <u>See services built for you</u>") + "</a>";
+        n2.firstChild.addEventListener("click", function () { ev("agency_services_click", { place: "top", topic: path }); });
+        hd.parentNode.insertBefore(n2, hd);
+      }
+      var st2 = d.createElement("style");
+      st2.textContent = ".ttf-ag{background:#172233;color:#fff;margin-top:48px;padding:30px 0 32px}.ttf-ag + footer{margin-top:0}.ttf-ag .in{max-width:1040px;margin:0 auto;padding:0 20px}.ttf-ag h2{color:#fff;margin:0 0 6px;font-size:32px}.ttf-ag .ld{margin:0 0 18px;color:#D5DAE1}" +
+        ".ttf-ag ul{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}.ttf-ag li{border:1px solid #48566B;border-radius:12px;padding:14px 16px;font-size:16px;line-height:1.45}.ttf-ag li b{display:block;font:600 21px/1.15 'Saira Condensed','Arial Narrow',sans-serif;color:#FFD24A;margin-bottom:4px}" +
+        ".ttf-ag .go{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}.ttf-ag .go a.m{background:#E0A800;color:#172233;font-weight:600;text-decoration:none;border-radius:8px;padding:12px 20px}.ttf-ag .go a.m:hover{background:#FFD24A}.ttf-ag .go a.t{color:#fff;font-weight:600}.ttf-ag .by{margin:16px 0 0;font-size:14px;color:#D5DAE1}@media (max-width:600px){.ttf-ag li{padding:10px 14px}.ttf-ag .by{padding-right:70px}.ttf-ag .go a.m{flex:1 1 100%;text-align:center}}";
+      d.head.appendChild(st2);
+      var C = isEs ? { h: "¿Tiene una agencia de títulos y placas?", l: "Servicios hechos para el trabajo de su mostrador.", i: [["Recepcionista con IA", "Contesta de día y de noche en español, inglés o francés, y les dice qué llevar."], ["Sitio web, Google y ChatGPT", "Para que los conductores de su zona lo encuentren."], ["Revisión de teléfonos gratis", "Sus líneas, su equipo y su factura."], ["Lugar destacado en su ciudad", "Gratis hasta el 30 de junio de 2027."]], a: "Ver los servicios (en inglés)", b: "Pedir la revisión gratis", y: "Servicios de CallDirector AI, la empresa que opera este sitio. No forman parte de la MVA." }
+        : { h: "Own a tag and title agency?", l: "Services built for the way your counter works.", i: [["AI receptionist", "Answers day and night in English, Spanish or French, and tells callers what to bring."], ["Website, Google and ChatGPT", "So drivers near you can find your agency."], ["Free phone system check", "Your lines, your equipment and your bill."], ["Featured spot in your town", "Free through June 30, 2027."]], a: "See services for agencies", b: "Get a free audit", y: "From CallDirector AI, the company that runs this site. Not part of the MVA." };
+      var ag = d.createElement("section"); ag.className = "ttf-ag"; ag.setAttribute("aria-label", C.h);
+      ag.innerHTML = '<div class="in"><h2>' + C.h + '</h2><p class="ld">' + C.l + "</p><ul>" + C.i.map(function (x) { return "<li><b>" + x[0] + "</b>" + x[1] + "</li>"; }).join("") + '</ul><div class="go"><a class="m" href="' + AG + '#services">' + C.a + '</a><a class="t" href="' + AG + '#request">' + C.b + '</a></div><p class="by">' + C.y + "</p></div>";
+      Array.prototype.forEach.call(ag.querySelectorAll("a"), function (a) { a.addEventListener("click", function () { ev("agency_services_click", { place: a.className === "m" ? "band" : "band_audit", topic: path }); }); });
+      var ft = d.querySelector("body > footer, footer");
+      if (ft) ft.parentNode.insertBefore(ag, ft);
+    } else {
+      Array.prototype.forEach.call(d.querySelectorAll("a[data-svc]"), function (a) { a.addEventListener("click", function () { ev("agency_service_ask", { service: a.getAttribute("data-svc") }); }); });
     }
     var rq = d.getElementById("request");
     if (rq && !isEs && (page === "guide" || page === "home") && !d.querySelector(".biz") && path.indexOf("/business-vehicles") < 0) {
