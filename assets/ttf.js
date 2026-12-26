@@ -138,7 +138,7 @@
       box.innerHTML = '<h2>Is this your agency?</h2><p>Confirm or update your hours, services, languages and service fee. Listings are free, and we never charge to change your details.</p>';
       var a1 = d.createElement("a");
       a1.className = "b";
-      a1.href = "mailto:drodrigue@calldirector.ai?subject=" + encodeURIComponent("Update my listing: " + name) +
+      a1.href = "mailto:listings@tagtitlefinder.com?subject=" + encodeURIComponent("Update my listing: " + name) +
         "&body=" + encodeURIComponent("Listing: https://tagtitlefinder.com/maryland/agency/" + slug + "/\n\nWhat should we update (hours, services, phone, service fee)?\n\n");
       a1.textContent = "Update this listing";
       a1.addEventListener("click", function () { ev("claim_click", { listing: slug }); });
